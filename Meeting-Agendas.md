@@ -1,1 +1,0 @@
-* <a href="https://crippledrat.slack.com/files/cbarill/F20EL7GS2/Meeting_Agenda" target="_blank">August 13, 2016</a>
