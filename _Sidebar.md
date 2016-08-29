@@ -1,0 +1,3 @@
+<a class="twitter-timeline" data-lang="en" data-theme="light" data-link-color="#2B7BB9" href="https://twitter.com/crippledrat">Tweets by crippledrat</a> <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+<a href="https://twitter.com/crippledrat" class="twitter-follow-button" data-show-count="false">Follow @crippledrat</a><script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
